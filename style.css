@@ -329,10 +329,10 @@ header{
   transform:translateY(-10px);
 }
 
-.about-card i{
-  font-size:50px;
-  color:#38bdf8;
-  margin-bottom:25px;
+.about-card > i{
+    font-size:50px;
+    color:#38bdf8;
+    margin-bottom:25px;
 }
 
 .about-card h2{
@@ -508,6 +508,8 @@ footer{
 
 /* ================= RESPONSIVE ================= */
 
+/* ================= RESPONSIVE ================= */
+
 @media(max-width:768px){
 
   .hero{
@@ -516,4 +518,68 @@ footer{
     padding-top:130px;
   }
 
-  .hero
+  .hero-text h1{
+    font-size:42px;
+  }
+
+  .hero-text p{
+    font-size:16px;
+  }
+
+  .navbar{
+    padding:20px 6%;
+  }
+
+  .nav-links{
+    gap:20px;
+  }
+
+  .about-container,
+  .project-grid,
+  .skill-container{
+    grid-template-columns:1fr;
+  }
+
+  .logo{
+    font-size:30px;
+  }
+
+}
+
+/* ================= CONTACT CARD ================= */
+
+.contact-item{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    background:#1e293b;
+    padding:16px 18px;
+    border-radius:15px;
+    margin-top:18px;
+}
+
+.contact-item:hover{
+    background:#273449;
+}
+
+.contact-icon{
+    font-size:24px !important;
+    color:#38bdf8 !important;
+    width:40px;
+    min-width:40px;
+    margin:0 !important;
+}
+
+.contact-item h4{
+    color:#fff;
+    margin:0 0 4px;
+}
+
+.contact-item a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.contact-item a:hover{
+    color:#38bdf8;
+}
